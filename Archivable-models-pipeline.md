@@ -6,4 +6,15 @@ As we work with models representing sales and products, it's essential to preser
 
 If the product doesn't have any sales yet, we should just delete it, otherwise, we should archive it.
 
-## Service object description
+## Service object abstraction
+
+```python
+class Archivator:
+    id: int | None
+    instance: ArchiveDeleted | None
+
+    def act():
+        # get instance
+        # check if there are dependancies
+        # decide to archive or delete based on dependency existence 
+```
